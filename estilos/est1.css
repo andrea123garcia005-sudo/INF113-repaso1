@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.padre{
+    background-color: black;
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+}
+.titulo{
+    background-color: pink;
+    margin: 5px;
+    height: 15%
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+}
+.contenido{
+    text-align: center;
+    background-color: palevioletred;
+    margin: 5px;
+    height: 70%;
+}
+.pie{
+    background-color: rgb(158, 117, 177);
+    margin: 5px;
+    height: 10%;
+}
+.contenido img{
+    height: 290px;
+    text-align: center;
+
+}
